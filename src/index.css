@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 338 100% 98%;
+    --foreground: 305 16% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 305 16% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 305 16% 16%;
+    --primary: 330 58% 72%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 336 67% 95%;
+    --secondary-foreground: 318 32% 32%;
+    --muted: 336 45% 95%;
+    --muted-foreground: 315 12% 48%;
+    --accent: 281 52% 74%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 350 75% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 335 55% 91%;
+    --input: 335 45% 90%;
+    --ring: 330 58% 72%;
+    --radius: 0.875rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#fff4f8] text-[#2f2330] font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Inter', 'Be Vietnam Pro', system-ui, sans-serif;
+  }
+}
+
+.pink-banner {
+  background: linear-gradient(125deg, #ffe7f1 0%, #fff0f6 42%, #f7e6fb 100%);
+}
+
+.lavender-strip {
+  background: linear-gradient(95deg, #f5eefe 0%, #f9f0fb 55%, #fdeef6 100%);
+}
+
+/* Custom thin pastel scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #fff4f8;
+}
+::-webkit-scrollbar-thumb {
+  background: #edc5d8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e18eb7;
+}
